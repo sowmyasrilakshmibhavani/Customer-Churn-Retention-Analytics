@@ -1,0 +1,5 @@
+PaymentMethod,No,Yes,Total Customers,Churn Rate (%)
+Electronic check,1294,1071,2365,45.28541226215645
+Mailed check,1304,308,1612,19.106699751861044
+Bank transfer (automatic),1286,258,1544,16.709844559585495
+Credit card (automatic),1290,232,1522,15.243101182654403
